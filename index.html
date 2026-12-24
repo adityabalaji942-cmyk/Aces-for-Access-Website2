@@ -648,7 +648,7 @@
     <nav class="primary" aria-label="Primary">
       <a href="#programs">Programs</a>
       <a href="#story">Our Story</a>
-      <a href="#partners">Partnerships</a>
+      <a href="#partners">Donations</a>
       <a href="#volunteer">Volunteer</a>
       <a href="#signup">Sign Up</a>
       <a href="#faq">FAQ</a>
@@ -670,7 +670,7 @@
   <div class="mobile-menu" id="mobileMenu">
     <a href="#programs">Programs</a>
     <a href="#story">Our Story</a>
-    <a href="#partners">Partnerships</a>
+    <a href="#partners">Donations</a>
     <a href="#volunteer">Volunteer</a>
     <a href="#signup">Sign Up</a>
     <a href="#faq">FAQ</a>
@@ -796,19 +796,19 @@
 <!-- ================= PARTNERSHIPS ================= -->
 <section class="partners" id="partners">
   <div class="wrap">
-    <a href="partner-scarborough-east.html" class="partner-spotlight" data-reveal>
-      <div class="partner-spotlight-media" style="background-image:url('scarborough-1.jpg')" role="img" aria-label="Two of us with bags of tennis balls donated by Scarborough East"></div>
-      <div class="partner-spotlight-body">
-        <span class="eyebrow">Featured partner</span>
-        <h3>Scarborough East Tennis &amp; Fitness Club</h3>
-        <p>Scarborough East donated 2,500 tennis balls, which brought us a lot closer to being ready for our first clinics.</p>
-        <span class="partner-spotlight-link">Read the story <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-      </div>
-    </a>
-    <div class="story-cards-head" data-reveal>
-      <span class="eyebrow">More stories</span>
-    </div>
-    <div class="story-cards">
+    <nav class="don-jump" aria-label="Donation sections"><a href="#we-give">What we give</a><a href="#we-received">What we’ve received</a></nav>
+    <div class="don-head" id="we-give" data-reveal><h2>What we give</h2><p>Equipment we’ve passed on to schools and programs.</p></div>
+    <div class="don-totals" data-reveal><div><strong data-count="4100">4,100</strong><span>tennis balls given</span></div><div><strong data-count="45">45</strong><span>rackets given</span></div></div>
+    <div class="story-cards don-two">
+      <a href="partner-grove-city.html" class="story-card" data-reveal>
+        <div class="story-card-media" style="background-image:url('grove-city-1.jpg');background-position:center 22%" role="img" aria-label="Two people beside a box and a pile of tennis rackets"></div>
+        <div class="story-card-body">
+          <span class="program-tag">Our latest donation</span>
+          <h3>More practice for Grove City High School</h3>
+          <p>We sent 1,500 tennis balls and 10 rackets so more students can get a racket in hand.</p>
+          <span class="partner-spotlight-link">Read the story <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </div>
+      </a>
       <a href="partner-aces-with-love.html" class="story-card" data-reveal>
         <div class="story-card-media" style="background-image:url('awl-1.jpg'),url('images/awl-1.jpg');background-position:center 30%" role="img" aria-label="Four of us with a coach from Aces With Love next to our donation"></div>
         <div class="story-card-body">
@@ -818,6 +818,18 @@
           <span class="partner-spotlight-link">Read the story <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
         </div>
       </a>
+    </div>
+    <div class="don-head" id="we-received" data-reveal><h2>What we’ve received</h2><p>The clubs whose generosity makes our giving possible.</p></div>
+    <a href="partner-scarborough-east.html" class="partner-spotlight" data-reveal>
+      <div class="partner-spotlight-media" style="background-image:url('scarborough-1.jpg')" role="img" aria-label="Two of us with bags of tennis balls donated by Scarborough East"></div>
+      <div class="partner-spotlight-body">
+        <span class="eyebrow">Featured partner</span>
+        <h3>Scarborough East Tennis &amp; Fitness Club</h3>
+        <p>Scarborough East donated 2,500 tennis balls, which brought us a lot closer to being ready for our first clinics.</p>
+        <span class="partner-spotlight-link">Read the story <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </div>
+    </a>
+    <div class="story-cards don-two don-received">
       <a href="partner-elysium-tennis.html" class="story-card" data-reveal>
         <div class="story-card-media" style="background-image:url('elysium-1.jpg'),url('images/elysium-1.jpg');background-position:center 20%" role="img" aria-label="One of us with a representative of Elysium Tennis"></div>
         <div class="story-card-body">
@@ -1014,7 +1026,7 @@
         <h4>Explore</h4>
         <a href="#programs">Programs</a>
         <a href="#story">Our Story</a>
-        <a href="#partners">Partnerships</a>
+        <a href="#partners">Donations</a>
         <a href="#signup">Sign Up</a>
         <a href="#faq">FAQ</a>
       </div>
@@ -1119,7 +1131,7 @@
 
   // scroll-spy
   var navLinks = document.querySelectorAll('nav.primary a');
-  var sections = ['programs','story','partners','signup','faq','contact'].map(function(id){return document.getElementById(id);});
+  var sections = ['story','programs','partners','signup','faq','contact'].map(function(id){return document.getElementById(id);});
   function onScrollSpy(){
     var pos = window.scrollY + 140;
     var current = null;
@@ -1352,5 +1364,6 @@
   });
 })();
 </script>
+<script src="effects.js"></script>
 </body>
 </html>
